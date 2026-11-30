@@ -32,7 +32,7 @@ menus:
       - [Hacks, /hacks/]
       - [Official App (Kettlewright), /official-app/]
       - [Translations, /localization/]
-      - [Guides for Wardens, /resources/rules-summary/]
+      - [Rules Summary, /resources/rules-summary/]
 
   - title: Adventures
     href: /adventures/
@@ -52,6 +52,7 @@ menus:
       - [Submission guide, /submissions/submission-guide/]
       - [Third-party content, /third-party/]
       - [Translations, /localization/]
+      - [Style Guide, /style-guide/]
   - title: Store
     href: /store/books/
     sections: [/store/]
