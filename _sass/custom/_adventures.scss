@@ -24,7 +24,7 @@
 /* the home head's right end: the three group links, then Browse all as a secondary button at the far right */
 .adv-head-end { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; }
 #home-adventures { padding-bottom: 80px; }  /* the usual 56px plus 24px before the Start slideshow */
-.adv-links a + a::before { content: '·'; margin: 0 8px; color: var(--muted); }
+.adv-sep { margin: 0 4px; color: var(--muted); }  /* outside the links, so it isn't underlined or read with them */
 /* the catalog's filters: one row from 1100px (each select as wide as its longest option, Author capped, Search taking
    the rest), two rows of three below that, and on phones two columns of at least 150px (one on the narrowest, where
    "Conversions (62)" wouldn't fit), with Search across the row */

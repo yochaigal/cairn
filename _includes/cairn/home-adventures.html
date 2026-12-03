@@ -10,7 +10,7 @@
   <div class="wrap">
     <div class="section-head"><h2 id="adv-home-title" tabindex="-1">Adventures for Cairn</h2>
       <div class="adv-head-end"><p class="adv-links">
-        {%- for g in site.data.cairn_adventure_groups %}<a href="{{ '/adventures/' | relative_url }}?g={{ g.id }}">{{ g.count }} {{ g.label | downcase }}</a>{% endfor -%}
+        {%- for g in site.data.cairn_adventure_groups %}{% unless forloop.first %} <span class="adv-sep" aria-hidden="true">·</span> {% endunless %}<a href="{{ '/adventures/' | relative_url }}?g={{ g.id }}">{{ g.count }} {{ g.label | downcase }}</a>{% endfor -%}
       </p><a class="btn btn-secondary" href="{{ '/adventures/' | relative_url }}">Browse all adventures</a></div></div>
     <ul class="adv-grid">
       {%- for e in picks limit: 4 %}{% include cairn/adv-card.html e=e h=3 %}{% endfor %}
