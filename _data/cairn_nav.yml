@@ -17,7 +17,7 @@ menus:
       - [PDFs and game files, /second-edition/game-files/]
       - [Print copies, /second-edition/print-copies/]
       - [First Edition, /first-edition/]
-      - [Barebones, /barebones/rules/]
+      - [Barebones, /barebones/]
   - title: Resources
     href: /resources/
     sections: [/resources/, /second-edition/tools/, /hacks/, /official-app/, /localization/]
