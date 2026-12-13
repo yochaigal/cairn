@@ -58,3 +58,4 @@ Sam is the author of Skorne and Adventure Hour, and writes on Into The Odd (and 
 - Jorphdan's Jocular Junction: ["Taking Cairn of Business"](https://youtu.be/x0LJAruoxks?si=oVIa51TgdkVih7dQ)
 - Axe Wizard: ["Cairn 2e Worldbuilding"](https://www.youtube.com/watch?v=TpvejI8ivtg)
 - Legends & Dice Cafe: ["Cairn 2e: Quick Tutorial"](https://www.youtube.com/watch?v=2X_hKQ09nLw)
+- Hilander RPGs: ["Cairn 2e Tutorial"](https://www.youtube.com/watch?v=vTLZZqTmp98)
